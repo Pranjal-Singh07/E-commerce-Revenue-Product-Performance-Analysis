@@ -1,4 +1,4 @@
-# Task 3 – SQL for Data Analysis
+# E-Commerce Revenue & Customer Concentration Analysis
 
 ## Objective
 
